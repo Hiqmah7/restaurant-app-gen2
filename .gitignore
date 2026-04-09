@@ -1,0 +1,32 @@
+# dependencies
+node_modules
+.pnp
+.pnp.js
+
+# testing
+coverage
+
+# production
+build
+dist
+dist-ssr
+*.local
+
+# misc
+.DS_Store
+.env
+.env.local
+.env.production.local
+.env.development.local
+
+# Amplify
+amplify_outputs.json
+amplify/backend/function/*/dist
+amplify/backend/function/*/node_modules
+.amplify
+
+# Editor
+.vscode
+.idea
+*.swp
+*.swo
